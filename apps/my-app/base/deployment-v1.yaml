@@ -14,7 +14,7 @@ spec:
       labels:
         app: my-app
         version: v1
-      annotions:
+      annotations:
         sidecar.istio.io/inject: "true"
     spec:
       containers:
