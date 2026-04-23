@@ -1,0 +1,4 @@
+resources:
+  - ../../base/deployment-v1.yaml
+  - ../../base/deployment-v2.yaml
+  - ../../base/service.yaml
